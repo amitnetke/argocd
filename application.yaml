@@ -1,7 +1,7 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metedata:
-  name: my-app-application
+  name: myapp-argo-application
   namespace: argocd
 spec:
   project: default
